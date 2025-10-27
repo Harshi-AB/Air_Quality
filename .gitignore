@@ -1,0 +1,23 @@
+# Node dependencies
+reactapp/node_modules/
+
+# Spring Boot build output
+springapp/target/
+
+# Build folders
+build/
+dist/
+out/
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
